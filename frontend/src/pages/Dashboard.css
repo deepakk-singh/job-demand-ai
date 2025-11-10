@@ -1,0 +1,33 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-container h1 {
+  text-align: center;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.no-data {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+.recharts-wrapper {
+  width: 100% !important;
+  height: 400px !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 1rem;
+  }
+}

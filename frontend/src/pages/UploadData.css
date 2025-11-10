@@ -1,0 +1,89 @@
+.upload-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.upload-container h1 {
+  text-align: center;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.upload-container p {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.upload-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.upload-box input[type="file"] {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #d1d5db;
+}
+
+.upload-box button {
+  padding: 0.6rem 1.5rem;
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.upload-box button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+.upload-box button:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.results-table {
+  overflow-x: auto;
+}
+
+.results-table h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #111827;
+}
+
+.results-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.results-table th,
+.results-table td {
+  padding: 0.8rem;
+  border: 1px solid #d1d5db;
+  text-align: center;
+}
+
+.results-table th {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+@media (max-width: 600px) {
+  .upload-box {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

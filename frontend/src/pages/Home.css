@@ -1,0 +1,250 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+  scroll-behavior: smooth;
+}
+
+/* Container */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  max-width: 900px;
+  background: linear-gradient(135deg, #3b82f6, #22c55e);
+  color: #fff;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.hero:hover {
+  transform: translateY(-5px);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-buttons button {
+  padding: 0.8rem 1.8rem;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.hero-buttons button:first-child {
+  background-color: #22c55e;
+  color: #fff;
+}
+
+.hero-buttons button:first-child:hover {
+  background-color: #16a34a;
+  transform: scale(1.05);
+}
+
+.hero-buttons button:last-child {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.hero-buttons button:last-child:hover {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+/* Form Section */
+.form-section {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  transition: transform 0.3s;
+}
+
+.form-section:hover {
+  transform: translateY(-5px);
+}
+
+.forecast-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.forecast-form input,
+.forecast-form select {
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.forecast-form input:focus,
+.forecast-form select:focus {
+  outline: none;
+  border: 2px solid #3b82f6;
+}
+
+.forecast-form button {
+  padding: 0.9rem 0;
+  background-color: #22c55e;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.forecast-form button:hover {
+  background-color: #16a34a;
+  transform: scale(1.05);
+}
+
+/* Result Section */
+.result-section {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.result-section:hover {
+  transform: translateY(-5px);
+}
+
+.result-box {
+  margin-top: 1rem;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: #e5e7eb;
+  color: #111827;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Result Colors */
+.result-high {
+  background-color: #22c55e;
+  color: #fff;
+}
+.result-medium {
+  background-color: #facc15;
+  color: #111827;
+}
+.result-low {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+/* Loader */
+.loader {
+  border: 4px solid #f3f4f6;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Footer */
+.footer {
+  background: #111827;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0.5rem;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  width: 100%;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons button {
+    font-size: 0.95rem;
+    padding: 0.7rem 1.5rem;
+  }
+
+  .form-section, .result-section {
+    padding: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .forecast-form input,
+  .forecast-form select {
+    font-size: 0.95rem;
+    padding: 0.7rem;
+  }
+
+  .forecast-form button {
+    font-size: 0.95rem;
+  }
+}
